@@ -1,3 +1,5 @@
+@Fukuro2023:
+
 As a user, I want to receive daily a aggregated list of links for new objects on sale that have appeared during the day.
 
 Specifications:
